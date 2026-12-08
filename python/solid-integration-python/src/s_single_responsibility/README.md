@@ -32,7 +32,7 @@ Cada responsabilidade foi isolada em uma classe coesa, enquanto o orquestrador c
 
 Seguindo a representação clássica de casos de uso utilizada por Robert C. Martin, o orquestrador `EventPipeline` atua como o **Use Case** central que delega cada tarefa para componentes especializados:
 
-![Diagrama SRP - EventPipeline UseCase](srp-diagram.png)
+![Diagrama SRP - EventPipeline UseCase](srp-diagram.jpg)
 
 *(Caso salve a imagem em outra pasta, basta ajustar o caminho relativo acima.)*
 
