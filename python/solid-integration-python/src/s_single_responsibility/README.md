@@ -34,8 +34,6 @@ Seguindo a representação clássica de casos de uso utilizada por Robert C. Mar
 
 ![Diagrama SRP - EventPipeline UseCase](srp-diagram.jpg)
 
-*(Caso salve a imagem em outra pasta, basta ajustar o caminho relativo acima.)*
-
 ---
 
 ## 3. Mapeamento nas Camadas da Arquitetura Limpa
