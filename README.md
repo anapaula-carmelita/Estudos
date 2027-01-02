@@ -17,7 +17,7 @@ My current focus is preparing for the PCAP certification and strengthening my fo
 
 | Plataforma | ![Python](https://img.shields.io/badge/-Python-blue) | ![C](https://img.shields.io/badge/-C-grey) | Status |
 | :--- | :--- | :---: | :---: |
-| **HackerRank** | [HackerRank](https://github.com/anapaula-carmelita/Estudos/tree/main/python/HackerRank) | [HackerRank](https://github.com/anapaula-carmelita/Estudos/tree/main/C/HackerRank) | ⏸️ 👷🏽‍♀️ *Paused* |
+| **HackerRank** | [HackerRank](https://github.com/anapaula-carmelita/Estudos/tree/main/python/HackerRank) | [HackerRank](https://github.com/anapaula-carmelita/Estudos/tree/main/C/HackerRank) | 🟢 *Active* |
 | **LeetCode** | [LeetCode](https://github.com/anapaula-carmelita/Estudos/tree/main/python/LeetCode) | [LeetCode](https://github.com/anapaula-carmelita/Estudos/tree/main/C/LeetCode) | ⏸️ 👷🏽‍♀️ *Paused* |
 
 ### Edube LABs solutions
@@ -26,12 +26,12 @@ My current focus is preparing for the PCAP certification and strengthening my fo
 | **Begginer** | ![C](https://img.shields.io/badge/-C-grey) | **[CLE](https://github.com/anapaula-carmelita/Estudos/tree/main/C/c-essentials)** |  ⏸️ 👷🏽‍♀️ *Paused* | 
 | **Intermediate** | ![Python](https://img.shields.io/badge/-Python-blue) | **[PCAP](https://github.com/anapaula-carmelita/Estudos/tree/main/python/python-essentials-2)** | ✅ *Done* |
 | **Intermediate** | ![C](https://img.shields.io/badge/-C-grey) | **[CLA](https://github.com/anapaula-carmelita/Estudos/tree/main/C/c-essentials-2)** | 🔜 *Coming soon* | 
-| **Advanced** | ![Python](https://img.shields.io/badge/-Python-blue) | **[PCPP 1](python/python-advanced)** | 🔜 *Coming soon* | 
+| **Advanced** | ![Python](https://img.shields.io/badge/-Python-blue) | **[PCPP 1](python/python-advanced)** | 🟢 *Active* | 
 
 ### Software Architecture & Design
 | Book / Topic | Language | Module | Status |
 | :---: | :---: | :---: | :---: |
-| **Clean Architecture** | ![Python](https://img.shields.io/badge/-Python-blue) | **[SOLID Principles](python/solid-integration-python)** | 🟢 *Active* |
+| **Clean Architecture** | ![Python](https://img.shields.io/badge/-Python-blue) | **[SOLID Principles](python/solid-integration-python)** | ⏸️ 👷🏽‍♀️ *Paused* |
 
 ---
 
