@@ -10,7 +10,7 @@ Welcome to my code laboratory! This repository gathers my programming challenge 
 
 Here, I document my practical study routine, applying **Data Structures** and **Mathematics**.
 
-My current focus is preparing for the PCAP certification and strengthening my foundational skills in C.
+My current focus is working through the PCPP1 labs and sharpening my problem-solving skills on HackerRank.
 
 ## 🗂️ Study Organization
 ### Solving Problems
